@@ -1,0 +1,72 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+ }
+         .body{
+            background-color: #F9F5F0;
+        }
+         footer{
+            background-color: black;
+            color:white;
+            display:flex;
+            justify-content: space-between;
+            padding: 30px;
+            align-items: center;
+            width:100%;
+            margin-top: 80px;
+        }
+        .end a{
+            text-decoration: none;
+            color:white;
+            padding:10px;
+        }
+        header{
+            background-color: black;
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+            font-style: Bold;
+            width:100%;
+        }
+        header p{
+            color:#D4AF37;
+            font-weight: bold;
+            font-size: 30px;
+            padding:10px;
+        }
+        .start a{
+            text-decoration: none;
+            color:white;
+            padding:10px;
+        }
+        .monAn{
+            display:flex;
+            justify-content: space-between;
+            margin-top:60px;
+            
+        }
+        .monAn p{
+            margin-top:30px;
+        }
+        .main{
+            font-size: 30px;
+            color:#D4AF37;
+            font-weight: 700;
+            
+        }
+        .khaiVi, .monChinh, .trangMieng{
+            padding:30px;
+            background-color: white;
+            margin:30px 10px;
+            border-radius: 15px;
+            height:550px;
+            box-shadow: 2px 2px 5px 3px #964e4e;
+            line-height:1.2;
+        img{
+            opacity: 1;
+            border-radius: 15px;
+            width:400px;
+            height:200px;
+            margin-top:30px;
+        }

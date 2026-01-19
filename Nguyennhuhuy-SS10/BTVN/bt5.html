@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #F8F8F8;
+        }
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+            padding: 20px;
+        }
+        .item {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+        .item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .price {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .big {
+            flex: 0 0 60%;
+        }
+        .small {
+            flex: 0 0 20%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Món nổi bật hôm nay</h1>
+    <section class="container">
+        <div class="item big">
+            <img src="https://i.pinimg.com/736x/76/ab/83/76ab8399fc3848c367486e1e77af0331.jpg" alt="Pizza">
+            <p>Pizza</p>
+            <span class="price">400.000đ</span>
+        </div>
+        <div class="item small">
+            <img src="https://i.pinimg.com/736x/b5/37/bd/b537bd5fab91662b7e130a89eca96ef0.jpg" alt="Steak">
+            <p>Steak</p>
+            <span class="price">200.000đ</span>
+        </div>
+        <div class="item small">
+            <img src="https://i.pinimg.com/736x/5c/7a/bf/5c7abf4bf3ac7440af505641a682d7cc.jpg" alt="KFC">
+            <p>KFC</p>
+            <span class="price">230.000đ</span>
+        </div>
+        <div class="item big">
+            <img src="https://i.pinimg.com/736x/c2/6e/93/c26e930f6356a41fdcc6ea7efe8091df.jpg" alt="Potato">
+            <p>Khoai tây</p>
+            <span class="price">50.000đ</span>
+        </div>
+        <div class="item big">
+            <img src="https://i.pinimg.com/736x/6f/5e/ab/6f5eab163e8eae1a2b0ac1c61cb82523.jpg" alt="Cake">
+            <p>Bánh ngọt</p>
+            <span class="price">150.000đ</span>
+        </div>
+    </section>
+</body>
+</html>
